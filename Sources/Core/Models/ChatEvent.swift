@@ -33,6 +33,7 @@ public enum ContentType: String {
     case participantInvited = "application/vnd.amazonaws.connect.event.participant.invited"
     case autoDisconnection = "application/vnd.amazonaws.connect.event.participant.autodisconnection"
     case chatRehydrated = "application/vnd.amazonaws.connect.event.chat.rehydrated"
+    case applicationJson = "application/json"
 }
 
 public enum MessageReceiptType: String {
